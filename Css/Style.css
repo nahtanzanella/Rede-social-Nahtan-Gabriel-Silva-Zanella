@@ -1,0 +1,15 @@
+header{
+    background: linear-gradient(rgb(189, 0, 189), rgb(255, 213, 0))
+}
+
+.seta{
+    height: 30px;
+    width: 30px;
+}
+
+li{
+    text-decoration: none;
+}
+.barra{
+    background: linear-gradient(rgb(189, 0, 189), rgb(255, 213, 0))
+}
